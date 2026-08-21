@@ -1,8 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Inter:wght@300;400;500&display=swap');
 
 * {
-    margin: 0;
-    padding: 0;
+    margin: 0px;
+    padding: 0px;
     box-sizing: border-box;
 }
 
@@ -200,18 +200,6 @@ body {
     order: 1;
 }
 
-footer {
-    border-top: 1px solid #171717;
-
-    padding: 30px;
-
-    text-align: center;
-
-    color: #666;
-
-    font-size: 11px;
-}
-
 .trailer {
     width: 100%;
     background: #000;
@@ -244,83 +232,327 @@ footer {
     border: 0;
 }
 
-@media (max-width: 800px) {
+.poster {
+      width: 100%;
+      max-width: 1000px;
+      min-height: 100vh;
+      margin: 0 auto;
+      padding: 40px 45px 35px;
 
-    .hero {
-        height: 360px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      overflow: hidden;
     }
 
-    .feature-row,
-    .feature-row.reverse {
-        grid-template-columns: 1fr;
+    /* =========================
+       TOP PLATFORM LOGOS
+       ========================= */
 
-        gap: 25px;
+    .platforms {
+      width: 100%;
+      max-width: 760px;
 
-        padding: 40px 0;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: repeat(2, 80px);
+      column-gap: 55px;
+      row-gap: 5px;
+
+      align-items: center;
+      justify-items: center;
     }
 
-    .feature-row.reverse .feature-image,
-    .feature-row.reverse .feature-text {
-        order: initial;
+    .platform-logo {
+      width: 100%;
+      height: 70px;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
-    .feature-text {
-        max-width: none;
+    .platform-logo img {
+      display: block;
+      max-width: 100%;
+      max-height: 65px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
     }
 
-    .feature-text h2 {
-        font-size: 21px;
+    /* Optional individual sizing */
+    .steam img {
+      max-width: 150px;
     }
+
+    .gog img {
+      max-width: 150px;
+    }
+
+    .humble img {
+      max-width: 150px;
+    }
+
+    .ps4 img,
+    .ps5 img {
+      max-width: 150px;
+    }
+
+    .xbox img {
+      max-width: 150px;
+    }
+
+    .switch img,
+    .switch2 img {
+      max-width: 150px;
+    }
+
+
+    /* =========================
+       HERO / SILKSONG IMAGE
+       ========================= */
+
+    .sell-image {
+      width: 100%;
+      max-width: 750px;
+      margin-top: 90px;
+
+      position: relative;
+    }
+
+.sell-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
 }
 
-@media (max-width: 500px) {
+.unity-section {
+  position: relative;
 
-    .hero {
-        height: 280px;
-    }
+  width: 100%;
+  min-height: 417px;
 
-    .hero-top {
-        top: 12px;
-        left: 15px;
-        right: 15px;
-    }
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
-    .team-logo img {
-        width: 37px;
-    }
+  overflow: hidden;
 
-    .socials {
-        gap: 12px;
-    }
-
-    .silksong-logo {
-        width: 80vw;
-        top: 55%;
-    }
-
-    .intro {
-        padding: 15px 15px;
-    }
-
-    .intro h1 {
-        font-size: 16px;
-    }
-
-    .content {
-        width: 90%;
-    }
-
-    .feature-row {
-        padding: 30px 0;
-    }
-
-    .feature-text h2 {
-        font-size: 19px;
-        margin-bottom: 15px;
-    }
-
-    .feature-text p {
-        font-size: 10px;
-        line-height: 1.7;
-    }
+  background-image: url("assets/Key\ Art\ Portrait\ Original.png");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
 }
+
+.unity-section__overlay {
+  position: absolute;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.38);
+
+  z-index: 1;
+}
+
+.unity-section__content {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+
+  padding: 50px 40px;
+}
+
+.unity-section__logo {
+  display: block;
+
+  width: 435px;
+  max-width: 80%;
+  height: auto;
+
+  margin-bottom: 48px;
+}
+
+.unity-section__description {
+  color: #fff;
+
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+
+  margin-bottom: 37px;
+}
+
+.unity-section__button {
+  width: 111px;
+  height: 56px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #fff;
+  color: #111;
+
+  text-decoration: none;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.unity-section__button:hover {
+  background: #e8e8e8;
+  transform: translateY(-1px);
+}
+
+.unity-section__button:active {
+  transform: translateY(0);
+}
+
+.container {
+      background: #ed2944;
+      color: #fff;
+      width: 100%;
+      padding: 45px 30px 60px;
+      text-align: center;
+}
+
+    .logo {
+      width: 190px;
+      height: auto;
+      display: block;
+      margin: 0 auto 15px;
+    }
+
+    .website-button {
+      display: inline-block;
+      background: #fff;
+      color: #ed2944;
+      text-decoration: none;
+      padding: 16px 28px;
+      font-size: 14px;
+      margin-bottom: 32px;
+      transition: all 0.25s ease;
+    }
+
+    .website-button:hover {
+      background: #f5f5f5;
+      transform: translateY(-2px);
+    }
+
+    .intro-bio {
+      background: #ed2944;
+      color: #fff;
+      max-width: 950px;
+      margin: 0 auto 35px;
+      font-size: 13px;
+      line-height: 1.8;
+      font-weight: 400;
+    }
+
+    /* Team */
+    .team {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 55px;
+      align-items: start;
+    }
+
+    .member {
+      text-align: center;
+    }
+
+    .member-image {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto 34px;
+      filter: grayscale(100%);
+    }
+
+    .member h2 {
+      font-size: 20px;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    .member p {
+      font-size: 13px;
+      line-height: 1.75;
+      max-width: 300px;
+      margin: 0 auto;
+    }
+
+.footer {
+      padding-top: 30px;
+      width: 100%;
+      height: 138px;
+      background: #ed293f;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .social-links {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      margin-bottom: 38px;
+    }
+
+    .social-link {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #fff;
+      color: #ed293f;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 15px;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .social-link:hover {
+      transform: translateY(-2px);
+      background: #f5f5f5;
+    }
+
+    .social-link.x {
+      font-size: 15px;
+    }
+
+    .social-link.youtube {
+      font-size: 14px;
+    }
+
+    .social-link.facebook {
+      font-size: 15px;
+    }
+
+    .copyright {
+      bottom: 20px;
+      font-size: 14px;
+      font-weight: 400;
+      letter-spacing: 0.1px;
+      text-align: center;
+    }
