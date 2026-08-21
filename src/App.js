@@ -10,7 +10,8 @@ import white_logo from './assets/logos/Team_Cherry_Logo_White.png';
 import ari_gibson from './assets/team/ari-gibson.webp';
 import william_pellen from './assets/team/william-pellen.webp';
 import jasmine_vine from './assets/team/jasmine-vine.webp';
-import unity from './assets/logos/unity-original.svg';
+import unity from './assets/made-unity.svg';
+import silksong_promo from './assets/Silksong_Promo_03.png';
 
 import steam from './assets/logos/steam-logo.webp';
 import gog from './assets/logos/gog-logo.webp';
@@ -20,6 +21,14 @@ import xbox from './assets/logos/XboxGamePass-logo.webp';
 import nintendo from './assets/logos/nintendo-logo.webp';
 import switch2 from './assets/logos/switch2_logo.webp';
 import ps5 from './assets/logos/PS5_logo.webp';
+
+import x from './assets/logos/x-logo.png';
+import youtube from './assets/logos/youtube-logo.png';
+import facebook from './assets/logos/facebook-logo.png';
+import blsky from './assets/logos/bluesky-logo.png';
+import x_white from './assets/logos/x-white-logo.png';
+import facebook_white from './assets/logos/facebook-white-logo.png';
+import blsky_white from './assets/logos/blsky-white-logo.png';
 
 import './App.css';
 
@@ -38,9 +47,9 @@ function App() {
             </div>
 
             <nav class="socials">
-                <a href="#">X</a>
-                <a href="#">f</a>
-                <a href="#">♥</a>
+                <a href="#"><img src={x_white} alt="Descripción de la imagen"/></a>
+                <a href="#"><img src={facebook_white} alt="Descripción de la imagen"/></a>
+                <a href="#"><img src={blsky_white} alt="Descripción de la imagen"/></a>
             </nav>
         </div>
 
@@ -257,19 +266,19 @@ function App() {
 
           <div class="social-links">
             <a href="#" class="social-link x" aria-label="X">
-              <i class="fa-brands fa-x-twitter"></i>
+              <i class="fa-brands fa-x-twitter"><img src={x} alt="Descripción de la imagen" class="member-image"/></i>
             </a>
 
             <a href="#" class="social-link youtube" aria-label="YouTube">
-              <i class="fa-brands fa-youtube"></i>
+              <i class="fa-brands fa-youtube"><img src={youtube} alt="Descripción de la imagen" class="member-image"/></i>
             </a>
 
             <a href="#" class="social-link facebook" aria-label="Facebook">
-              <i class="fa-brands fa-facebook-f"></i>
+              <i class="fa-brands fa-facebook-f"><img src={facebook} alt="Descripción de la imagen" class="member-image"/></i>
             </a>
 
             <a href="#" class="social-link" aria-label="Social">
-              <i class="fa-solid fa-butterfly"></i>
+              <i class="fa-solid fa-butterfly"><img src={blsky} alt="Descripción de la imagen" class="member-image"/></i>
             </a>
           </div>
 

@@ -18,7 +18,7 @@ body {
 
 .hero {
     position: relative;
-    height: 420px;
+    height: 560px;
     width: 100%;
     overflow: hidden;
     background: #071414;
@@ -31,7 +31,8 @@ body {
     background-image: url("./assets/silksong_logo_white_4k_White.png");
     background-size: cover;
     background-position: center;
-    width: 800px;
+    width: 600px;
+    height: 278px;
 }
 
 .hero-overlay {
@@ -50,18 +51,16 @@ body {
 .hero-top {
     position: absolute;
     z-index: 5;
-
     top: 18px;
     left: 25px;
     right: 25px;
-
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
 }
 
 .team-logo img {
-    width: 48px;
+    width: 120px;
     height: auto;
 }
 
@@ -76,6 +75,10 @@ body {
     font-size: 13px;
     opacity: .9;
     transition: opacity .2s ease;
+}
+
+.socials a img{
+  width: 25px;
 }
 
 .socials a:hover {
@@ -105,15 +108,15 @@ body {
 }
 
 .intro h1 {
-    font-size: 20px;
+  margin-top: 30px;
+    font-size: 45px;
     font-weight: 400;
     letter-spacing: .2px;
 }
 
 .content {
-    width: min(1000px, 88%);
+    width: min(1400px, 88%);
     margin: 0 auto;
-
     padding: 0 0 80px;
 }
 
@@ -123,12 +126,9 @@ body {
 .feature-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
-
-    gap: 70px;
-
+    gap: 60px;
     align-items: center;
-
-    padding: 45px 0;
+    padding: 25px 0;
 }
 
 
@@ -157,17 +157,14 @@ body {
     transform: scale(1.035);
 }
 
-
-/* text */
-
 .feature-text {
-    max-width: 430px;
+  width: 95%;
 }
 
 .feature-text h2 {
     font-family: "Cinzel", Georgia, serif;
 
-    font-size: 23px;
+    font-size: 35px;
     font-weight: 500;
     line-height: 1.25;
 
@@ -179,7 +176,7 @@ body {
 .feature-text p {
     color: #c6c6c6;
 
-    font-size: 11px;
+    font-size: 16px;
     line-height: 1.75;
 
     margin-bottom: 15px;
@@ -238,27 +235,19 @@ body {
       min-height: 100vh;
       margin: 0 auto;
       padding: 40px 45px 35px;
-
       display: flex;
       flex-direction: column;
       align-items: center;
       overflow: hidden;
     }
 
-    /* =========================
-       TOP PLATFORM LOGOS
-       ========================= */
-
     .platforms {
       width: 100%;
-      max-width: 760px;
-
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      grid-template-rows: repeat(2, 80px);
+      grid-template-rows: repeat(2, 150px);
       column-gap: 55px;
       row-gap: 5px;
-
       align-items: center;
       justify-items: center;
     }
@@ -266,7 +255,6 @@ body {
     .platform-logo {
       width: 100%;
       height: 70px;
-
       display: flex;
       align-items: center;
       justify-content: center;
@@ -275,50 +263,43 @@ body {
     .platform-logo img {
       display: block;
       max-width: 100%;
-      max-height: 65px;
-      width: auto;
-      height: auto;
+      width:auto;
+      height: 100px;
       object-fit: contain;
     }
 
     /* Optional individual sizing */
     .steam img {
-      max-width: 150px;
+      max-width: 300px;
     }
 
     .gog img {
-      max-width: 150px;
+      max-width: 300px;
     }
 
     .humble img {
-      max-width: 150px;
+      max-width: 300px;
     }
 
     .ps4 img,
     .ps5 img {
-      max-width: 150px;
+      max-width: 300px;
     }
 
     .xbox img {
-      max-width: 150px;
+      max-width: 300px;
     }
 
     .switch img,
     .switch2 img {
-      max-width: 150px;
+      max-width: 300px;
     }
 
-
-    /* =========================
-       HERO / SILKSONG IMAGE
-       ========================= */
-
     .sell-image {
-      width: 100%;
-      max-width: 750px;
+      width: 950px;
       margin-top: 90px;
-
       position: relative;
+      margin-bottom: 70px;
     }
 
 .sell-image img {
@@ -340,7 +321,7 @@ body {
 
   overflow: hidden;
 
-  background-image: url("assets/Key\ Art\ Portrait\ Original.png");
+  background-image: url("assets/Silksong_Promo_03.png");
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
@@ -372,12 +353,10 @@ body {
 
 .unity-section__logo {
   display: block;
-
-  width: 435px;
+  width: auto;
   max-width: 80%;
-  height: auto;
-
-  margin-bottom: 48px;
+  height: 120px;
+  margin-bottom: 10px;
 }
 
 .unity-section__description {
@@ -530,6 +509,12 @@ body {
       text-decoration: none;
       font-size: 15px;
       transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .social-link i img{
+      margin: auto;
+      height: 20px;
+      width: 20px;
     }
 
     .social-link:hover {
