@@ -39,17 +39,17 @@ function App() {
         <div class="hero-overlay"></div>
         <div class="hero-top">
           <div class="team-logo">
-            <img src={white_logo} alt="Descripción de la imagen"/>
+            <img src={white_logo} alt="team-cherry log"/>
           </div>
           <nav class="socials">
-            <a href="https://x.com/teamcherrygames"><img src={x_white} alt="Descripción de la imagen"/></a>
-            <a href="https://www.youtube.com/user/teamcherrygames"><img src={youtube_white} alt="Descripción de la imagen"/></a>
-            <a href="https://www.facebook.com/teamcherrygames"><img src={facebook_white} alt="Descripción de la imagen"/></a>
-            <a href="https://bsky.app/profile/did:plc:njcr3moahtid7crxdjtu26jp"><img src={blsky_white} alt="Descripción de la imagen"/></a>
+            <a href="https://x.com/teamcherrygames"><img src={x_white} alt="x-logo"/></a>
+            <a href="https://www.youtube.com/user/teamcherrygames"><img src={youtube_white} alt="you tubr logo"/></a>
+            <a href="https://www.facebook.com/teamcherrygames"><img src={facebook_white} alt="face book logo"/></a>
+            <a href="https://bsky.app/profile/did:plc:njcr3moahtid7crxdjtu26jp"><img src={blsky_white} alt="blue sky logo"/></a>
           </nav>
         </div>
 
-        <img src={back} alt="Descripción de la imagen"/>
+        <img src={back} alt="hornet background"/>
       </div>
       <section class="intro">
         <h1>Ascend to the Peak of a Haunted Kingdom</h1>
@@ -57,7 +57,7 @@ function App() {
       <div class="content">
         <section class="feature-row">
           <div class="feature-image">
-            <img src={grotto} alt="Descripción de la imagen"/>
+            <img src={grotto} alt="grotto scenario"/>
           </div>
           <div class="feature-text">
             <h2>Captured and Taken to a Distant Land</h2>
@@ -76,7 +76,7 @@ function App() {
         </section>
         <section class="feature-row reverse">
           <div class="feature-image">
-            <img src={coral} alt="Descripción de la imagen"/>
+            <img src={coral} alt="coral scenario"/>
           </div>
           <div class="feature-text">
             <h2>Lethal Acrobatic Action</h2>
@@ -96,7 +96,7 @@ function App() {
         </section>
         <section class="feature-row">
           <div class="feature-image">
-            <img src={bellbeast} alt="Descripción de la imagen"/>
+            <img src={bellbeast} alt="bell beast scenario"/>
           </div>
           <div class="feature-text">
             <h2>Beauty and Wonder in a Haunted World</h2>
@@ -127,38 +127,38 @@ function App() {
       <div className='poster'>
         <section class="platforms">
           <div class="platform-logo steam">
-            <img src={steam} alt="Descripción de la imagen"/>
+            <img src={steam} alt="steam logo "/>
           </div>
           <div class="platform-logo gog">
-            <img src={gog} alt="Descripción de la imagen"/>
+            <img src={gog} alt="gog logo"/>
           </div>
           <div class="platform-logo humble">
-            <img src={humble} alt="Descripción de la imagen"/>
+            <img src={humble} alt="humble logo"/>
           </div>
           <div class="platform-logo ps4">
-            <img src={ps4} alt="Descripción de la imagen"/>
+            <img src={ps4} alt="ps4 logo"/>
           </div>
           <div class="platform-logo xbox">
-            <img src={xbox} alt="Descripción de la imagen"/>
+            <img src={xbox} alt="xbox logo"/>
           </div>
           <div class="platform-logo switch">
-            <img src={nintendo} alt="Descripción de la imagen"/>
+            <img src={nintendo} alt="switch logo "/>
           </div>
           <div class="platform-logo switch2">
-            <img src={switch2} alt="Descripción de la imagen"/>
+            <img src={switch2} alt="switch 2 logo"/>
           </div>
           <div class="platform-logo ps5">
-            <img src={ps5} alt="Descripción de la imagen"/>
+            <img src={ps5} alt="ps4 logo"/>
           </div>
         </section>
         <section class="sell-image">
-          <img src={three_games} alt="Descripción de la imagen"/>
+          <img src={three_games} alt="promotional img"/>
         </section>
       </div>
       <div className='unity-section'>
         <div class="unity-section__overlay"></div>
         <div class="unity-section__content">
-          <img class="unity-section__logo" src={unity} alt="Descripción de la imagen"/>
+          <img class="unity-section__logo" src={unity} alt="unity logo"/>
           <p class="unity-section__description">
             Learn about the methods we used to make Hollow Knight, and about the
             engine under-pinning the whole game.
@@ -169,7 +169,7 @@ function App() {
         </div>
         </div>
       <div className='container'>
-        <img src={white_logo} alt="Descripción de la imagen" class="logo"/>
+        <img src={white_logo} alt="team cherry logo" class="logo"/>
         <a
           href="https://www.teamcherry.com.au/"
           class="website-button"
@@ -186,7 +186,7 @@ function App() {
         </p>
         <section class="team">
           <article class="member">
-            <img src={ari_gibson} alt="Descripción de la imagen" class="member-image"/>
+            <img src={ari_gibson} alt="ari img" class="member-image"/>
             <h2>Ari Gibson</h2>
             <p>
               Ari is responsible for game design alongside William. He creates
@@ -194,7 +194,7 @@ function App() {
             </p>
           </article>
           <article class="member">
-            <img src={william_pellen} alt="Descripción de la imagen" class="member-image"/>
+            <img src={william_pellen} alt="william img" class="member-image"/>
             <h2>William Pellen</h2>
             <p>
               William designs the game along with Ari. He creates the enemy, boss
@@ -203,7 +203,7 @@ function App() {
             </p>
           </article>
           <article class="member">
-            <img src={jasmine_vine} alt="Descripción de la imagen" class="member-image"/>
+            <img src={jasmine_vine} alt="jasmine img" class="member-image"/>
             <h2>Jasmine Vine</h2>
             <p>
               Jasmine is Silksong's supremely talented coder. She's been building
@@ -215,16 +215,16 @@ function App() {
         <div class="footer">
           <div class="social-links">
             <a href="http://x.com/teamcherrygames" class="social-link x" aria-label="X">
-              <i class="fa-brands fa-x-twitter"><img src={x} alt="Descripción de la imagen" class="member-image"/></i>
+              <i class="fa-brands fa-x-twitter"><img src={x} alt="x logo" class="member-image"/></i>
             </a>
             <a href="https://www.youtube.com/user/teamcherrygames" class="social-link youtube" aria-label="YouTube">
-              <i class="fa-brands fa-youtube"><img src={youtube} alt="Descripción de la imagen" class="member-image"/></i>
+              <i class="fa-brands fa-youtube"><img src={youtube} alt="youtube logo" class="member-image"/></i>
             </a>
             <a href="https://www.facebook.com/teamcherrygames" class="social-link facebook" aria-label="Facebook">
-              <i class="fa-brands fa-facebook-f"><img src={facebook} alt="Descripción de la imagen" class="member-image"/></i>
+              <i class="fa-brands fa-facebook-f"><img src={facebook} alt="facebook logo" class="member-image"/></i>
             </a>
             <a href="https://bsky.app/profile/did:plc:njcr3moahtid7crxdjtu26jp" class="social-link" aria-label="Social">
-              <i class="fa-solid fa-butterfly"><img src={blsky} alt="Descripción de la imagen" class="member-image"/></i>
+              <i class="fa-solid fa-butterfly"><img src={blsky} alt="blue sky logo" class="member-image"/></i>
             </a>
           </div>
           <div class="copyright">
